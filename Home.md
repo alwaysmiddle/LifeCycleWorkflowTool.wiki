@@ -1,2 +1,11 @@
-## Welcome to the LifeCycleWorkflowTool wiki!
+# Welcome to the LifeCycleWorkflowTool wiki!
 
+## This is the main section to serve as starting point to advanced usage Workflow Automation Tool. This documentation will be divided into five main sections as following:
+
+* [Settings Section](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/User-Settings)
+* [Template Details](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/Template-Details)
+* [Backend Workflow](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/Backend-Program-Flow)
+* [Class Libraries]()
+* [Potential Issues]()
+* [Trouble Shooting]()
+* [Dependencies]()
