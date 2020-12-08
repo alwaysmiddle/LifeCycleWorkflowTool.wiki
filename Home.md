@@ -8,4 +8,3 @@ This is the main section to serve as starting point to advanced usage Workflow A
 * [Class Libraries]()
 * [Potential Issues]()
 * [Trouble Shooting]()
-* [Dependencies]()
