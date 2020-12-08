@@ -1,6 +1,6 @@
 # Welcome to the LifeCycleWorkflowTool wiki!
 
-## This is the main section to serve as starting point to advanced usage Workflow Automation Tool. This documentation will be divided into five main sections as following:
+### This is the main section to serve as starting point to advanced usage Workflow Automation Tool. This documentation will be divided into five main sections as following:
 
 * [Settings Section](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/User-Settings)
 * [Template Details](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/Template-Details)
