@@ -39,10 +39,12 @@
 <br/>
 <br/>
 <!-- ABOUT THE PROJECT -->
-### About The Project
+## About The Project
 asdfasdf
 asdfdasfasdfasdfsadf
 
 ### Built With
 asdfsafsdafasdfasdf
 adsfasf
+
+<!-- GETTING STARTED -- TODO>
