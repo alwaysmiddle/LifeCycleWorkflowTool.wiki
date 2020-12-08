@@ -3,46 +3,12 @@
 * [Getting Started](#getting-started)
 
 <br/>
-1
-1
-11
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-11
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-11
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
 <!-- ABOUT THE PROJECT -->
 ## About The Project
