@@ -1,4 +1,4 @@
-# Welcome to the LifeCycleWorkflowTool wiki!
+### Welcome to the LifeCycleWorkflowTool wiki!
 
 This is the main section to serve as starting point to advanced usage Workflow Automation Tool. This documentation will be divided into five main sections as following:
 
