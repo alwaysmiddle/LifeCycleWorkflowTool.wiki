@@ -16,9 +16,6 @@ This is the main section to serve as starting point to advanced usage Workflow A
 ##### Class objects library to provide brief explanation for future development.
  * [Class Libraries](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/Class-Libraries)
 
-##### Potential pitfall within the program can lead to fatal crashes.
- * [Potential Issues](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/Potential-Issues)
-
 ##### FAQ for common problems.
  * [Trouble Shooting](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/Trouble-Shooting)
 ***
