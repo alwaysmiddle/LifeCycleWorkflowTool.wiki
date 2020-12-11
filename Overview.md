@@ -57,3 +57,4 @@ Settings are divided into banner settings and worksheet settings.
 
 For more information please refer to the individual pages in relevant section.
 
+[Go back to Home](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki)
