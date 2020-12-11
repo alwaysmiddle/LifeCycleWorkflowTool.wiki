@@ -1,6 +1,6 @@
 General walkthrough of the entire thebay settings and what they are meant to do.
 
-under construction, not publicly visible:
+**under construction, not publicly visible:**
 
 * UPC
 * inventory value settings
