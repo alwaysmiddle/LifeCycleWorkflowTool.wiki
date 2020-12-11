@@ -52,3 +52,8 @@ Settings are divided into banner settings and worksheet settings.
 * Locations of cells being copied
 * Adjustable template formats for future changes.
 * Adjustable worksheet names.
+
+***
+
+For more information please refer to the individual pages in relevant section.
+
