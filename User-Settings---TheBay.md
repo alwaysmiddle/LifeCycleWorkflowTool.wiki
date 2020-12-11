@@ -1,6 +1,11 @@
 General walkthrough of the entire thebay settings and what they are meant to do.
 
-Noscombined settings.
+under construction, not publicly visible:
+
+* UPC
+* inventory value settings
+* Workflow settings
+* Noscombined settings.
 
 
 ### For Common Components refer to:
