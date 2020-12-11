@@ -13,6 +13,7 @@ Short description of the project inner structure
 Descriptiong of the backend, frontend, and testing module.
 
 ### Deployment
+Description of squirrel (tool used for deploying this project)
 
 ## List of Classes
 Dedicated page of objects used and their short description
