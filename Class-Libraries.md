@@ -2,13 +2,14 @@ This is demo for table of contents used for future class library construction.
 
 * [About the Project](#about-the-project)
   * [Built With](#built-with)
-* [Getting Started](#getting-started)
+* [List of Classes](#list-of-classes)
 
 <!-- ABOUT THE PROJECT -->
 ## About The Project
-asdfasdf
-asdfdasfasdfasdfsadf
+Short description of the project inner structure
 
 ### Built With
-asdfsafsdafasdfasdf
-adsfasf
+
+
+### List of Classes
+Dedicated page of objects used and their short description
