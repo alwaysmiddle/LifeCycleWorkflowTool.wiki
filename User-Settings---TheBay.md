@@ -1,3 +1,5 @@
+General walkthrough of the entire thebay settings and what they are meant to do.
+
 Noscombined settings.
 
 
