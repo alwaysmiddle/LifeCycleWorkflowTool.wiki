@@ -1,6 +1,9 @@
 ### These following components are shared by all banners 
 
+##### Banner Settings
 * Basic Banner Operations
+
+##### Worksheet Settings
 * Basic Type operation (TODO link to class library)
 * Data Source Type operation (TODO link to class library)
 * Report Type operation (TODO link to class library)
