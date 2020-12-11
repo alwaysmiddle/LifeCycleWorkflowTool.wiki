@@ -42,5 +42,13 @@ The temporary templates are opened awaiting for input files to be processed.
 Settings are divided into banner settings and worksheet settings.
 
 ##### Banner Settings
+* Date
+* Output folder locations
+* Input file locations
+* Default name and passwords
+* Option to generate WIP with formula intact (Debugging purpose at cost of loading time)
 
 ##### Worksheet Settings
+* Locations of cells being copied
+* Adjustable template formats for future changes.
+* Adjustable worksheet names.
