@@ -4,7 +4,7 @@
 * Basic Banner Operations
 
 ##### Worksheet Settings
-* Basic Type operation (TODO link to class library)
+* [Basic Type operation](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/User-Settings-%23Common-Structure-%23Basic-Type-operation)
 * Data Source Type operation (TODO link to class library)
 * Report Type operation (TODO link to class library)
 
