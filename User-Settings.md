@@ -4,4 +4,4 @@ Banners:
 
 
 Common setting structures under all banners
-* [Common structure](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/User-Settings---Common-Structure)
+* [Common structure](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/User-Settings-%23Common-Structure)
