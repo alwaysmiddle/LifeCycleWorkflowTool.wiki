@@ -1,6 +1,6 @@
 Banners:
 
-* [TheBay](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/User-Settings---TheBay)
+* [TheBay](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/User-Settings-%23Banner-%23TheBay)
 
 
 Common setting structures under all banners
