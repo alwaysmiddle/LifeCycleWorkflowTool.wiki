@@ -15,17 +15,32 @@ There are no further steps required to communicate with final sheet objects.
 
 ```
 //JSON object for Basic Type operation settings
-"BitreportSettings": {
+"InactiveUpcSettings": {
       "WipSettings": {
-        "WorksheetName": "Ttl_Inv",
+        "FormulaRow": 3,
+        "ReferenceRow": 4,
+        "WorksheetName": "Inactive_UPC",
+        "HeaderRow": 7,
+        "WritingRow": 8,
+        "ReadingAddress": "A:AS"
+      },
+      "FinalSettings": {
+        "WorksheetName": "Additional Color Sizes Report",
+        "WritingAddress": "A4"
+      },
+      "DataSourceSettings": {
         "HeaderRow": 1,
         "WritingRow": 1,
-        "ReadingAddress": "A:E"
+        "WorksheetName": "UPC_Looker"
       }
-    }
 ```
 ### WipSettings:
 This setting give basic set of information for the program's operation. It includes the following: 
+
+#### FormulaRow
+#### ReferenceRow
+
+** Section below is the same as [Basic Type Operation](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/User-Settings-%23Common-Structure-%23Basic-Type-operation) : **
 
 #### Worksheetname:
 Name of the worksheet in WIP template.
