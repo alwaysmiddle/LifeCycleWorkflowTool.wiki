@@ -1,15 +1,19 @@
 ### Description:
 
-Data type operations refer to the simple operations between the work in progress (WIP) template and the final template.
+Data type operations builds on top of [Basic Type Operation](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/User-Settings-%23Common-Structure-%23Basic-Type-operation). The WipSettings are expanded with two additional fields to account for the additional customizable formula operations. 
 
-The general steps can be distilled down to the following steps:
+Since data type operations require to communicate to the Final template, additional Final template setting are stored.
+
+Data source operations also require customizable formula adjustment in some cases, "DataSourceSettings" describes the settings that guide the related calculations. 
+
+The general steps of this operation can be distilled down to the following steps:
 
 1. Load input files data onto the WIP template respective data sheet.
 2. Process the input file data based on the WIP template.
 
 There are no further steps required to communicate with final sheet objects.
 
-(TODO) Link to Basic Type operation object in the class notes list.
+(TODO) Link to Data source Type operation object in the class notes list.
 
 ### Example:
 
@@ -40,7 +44,7 @@ This setting give basic set of information for the program's operation. It inclu
 #### FormulaRow
 #### ReferenceRow
 
-** Section below is the same as [Basic Type Operation](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/User-Settings-%23Common-Structure-%23Basic-Type-operation) : **
+**Section below is the same as [Basic Type Operation](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/User-Settings-%23Common-Structure-%23Basic-Type-operation) :**
 
 #### Worksheetname:
 Name of the worksheet in WIP template.
