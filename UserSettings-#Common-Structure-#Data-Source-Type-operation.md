@@ -1,13 +1,23 @@
 **Under construction**
+***
 ### Description:
+
+Data source type operation requires additional data source compared the basic type operation. The operation involves an additional worksheet to store imported data and do calculations during output file generation.
+
+Data type operation refers to a collection of 3 subset of operations, the requirements are:
+* Data source worksheet
+> Located inside Work in progress(WIP) template.
+Data source worksheet is responsible to store the data imported from the input files.
+* Main operation worksheet
+> Located inside Work in progress(WIP) template.
+Main operation worksheet is the main calculation section that houses all the custom formula logic and calculation steps to ensure workflow output.
+* Final destination worksheet
+> The final destination worksheet is usually located inside final template workbook.
+Final destination worksheet settings guide the formatted output.
 
 Data type operations builds on top of [Basic Type Operation](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/User-Settings-%23Common-Structure-%23Basic-Type-operation). The WipSettings are expanded with two additional fields to account for the additional customizable formula operations. 
 
-Since data type operations require to communicate to the Final template, additional Final template setting are stored.
-
-Data source operations also require customizable formula adjustment in some cases, "DataSourceSettings" describes the settings that guide the related calculations. 
-
-The general steps of this operation can be distilled down to the following steps:
+The **general operation steps** are as follows:
 
 1. Load input files data onto the WIP template respective data sheet.
 2. Process the input file data based on the WIP template.
@@ -16,6 +26,7 @@ There are no further steps required to communicate with final sheet objects.
 
 (TODO) Link to Data source Type operation object in the class notes list.
 
+***
 ### Example:
 
 ```
@@ -46,7 +57,7 @@ This setting give basic set of information for the program's operation. It inclu
 This is the row that is designated for storing all the customized excel formula, the user could use to embed custom logic correspond to their own respective columns below the formula.
 
 #### ReferenceRow
-This is the row that is designated for referencing all the data sheet's column name to extract data and calculate based on the logic supplied. Note that program print blank results if there are mismatching column names.
+This is the row that is designated for referencing all the data source based on the main operation sheet's column name to extract data and calculate based on the logic supplied. Note that program print blank results if there are mismatching column names.
 
 **Section below is the same as [Basic Type Operation](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/User-Settings-%23Common-Structure-%23Basic-Type-operation) :**
 
