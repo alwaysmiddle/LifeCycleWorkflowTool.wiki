@@ -43,7 +43,10 @@ There are no further steps required to communicate with final sheet objects.
 This setting give basic set of information for the program's operation. It includes the following: 
 
 #### FormulaRow
+This is the row that is designated for storing all the customized excel formula, the user could use to embed custom logic correspond to their own respective columns below the formula.
+
 #### ReferenceRow
+This is the row that is designated for referencing all the data sheet's column name to extract data and calculate based on the logic supplied. Note that program print blank results if there are mismatching column names.
 
 **Section below is the same as [Basic Type Operation](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/User-Settings-%23Common-Structure-%23Basic-Type-operation) :**
 
