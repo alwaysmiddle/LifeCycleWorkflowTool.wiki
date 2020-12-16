@@ -2,7 +2,7 @@
 ***
 ### Description:
 
-Data source type operation requires additional data source compared the basic type operation. The operation involves an additional worksheet to store imported data and do calculations during output file generation.
+Report type operation requires additional data source compared the basic type operation. The operation involves an additional worksheet to store imported data and do calculations during output file generation.
 
 Data type operation refers to a collection of 3 subset of operations, the requirements are:
 * Data source worksheet
