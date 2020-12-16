@@ -19,10 +19,10 @@ Data type operations builds on top of [Basic Type Operation](https://github.com/
 
 The **general operation steps** are as follows:
 
-1. Load input files data onto the WIP template respective data sheet.
-2. Process the input file data based on the WIP template.
-
-There are no further steps required to communicate with final sheet objects.
+1. Load input files data onto the data source worksheet.
+2. Input data is used for calculations on the main operation worksheet.
+3. Formulas in formula row are used to process the customized calculations.
+4. Output results is put on halt while waiting for copy operation into the final template.
 
 (TODO) Link to Data source Type operation object in the class notes list.
 
