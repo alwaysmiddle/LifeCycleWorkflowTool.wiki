@@ -2,16 +2,13 @@
 ***
 ### Description:
 
-Report type operation requires additional data source compared the basic type operation. The operation involves an additional worksheet to store imported data and do calculations during output file generation.
+Report type operation involves no calculations compared to other types of operation. This operation stores all relevant information about report generations including areas to copy and to skip.
 
 Data type operation refers to a collection of 3 subset of operations, the requirements are:
-* Data source worksheet
+* Report Worksheet
 > Located inside Work in progress(WIP) template.
 Data source worksheet is responsible to store the data imported from the input files.
-* Main operation worksheet
-> Located inside Work in progress(WIP) template.
-Main operation worksheet is the main calculation section that houses all the custom formula logic and calculation steps to ensure workflow output.
-* Final destination worksheet
+* Final Report Worksheet
 > The final destination worksheet is usually located inside final template workbook.
 Final destination worksheet settings guide the formatted output.
 
