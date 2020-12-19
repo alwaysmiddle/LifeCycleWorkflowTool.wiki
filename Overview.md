@@ -14,9 +14,9 @@ There are few variations of input files depending on the banner, but generally t
 The operations further divides into 3 types of operations ranking from simple operations to slightly more complex ones with added steps.
 The tasks that needs to be done on workflow template are categorized as follows:
 
-* Basic Type operation (TODO link to class library)
-* Data Source Type operation (TODO link to class library)
-* Report Type operation (TODO link to class library)
+* [Basic Type Operation](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/User-Settings-%23Common-Structure-%23Basic-Type-operation)
+* [Data Source Type Operation](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/User-Settings-%23Common-Structure-%23Data-Source-Type-operation)
+* [Report Type Operation](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/User-Settings-%23Common-Structure-%23Report-Type-operation)
 
 The WIP operation is made up by a combination of the above operation types, usually have one set of operation associated per input file in each banner.
 
