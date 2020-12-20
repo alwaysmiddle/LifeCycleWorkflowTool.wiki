@@ -27,8 +27,7 @@ The **general operation steps** are as follows:
 
 ```
 //JSON object for Report Type operation settings
-"SummarySettings": 
-    {
+"SummarySettings": {
       "ReportSettings": {
         "WorksheetName": "WF Summary Chart",
         "DateAddress": "N5",
