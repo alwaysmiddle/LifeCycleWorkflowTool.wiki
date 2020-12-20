@@ -7,19 +7,18 @@ Report type operation involves no calculations compared to other types of operat
 Report type operation consist only two set of settings from:
 * Report Worksheet
 > Located inside Work in progress(WIP) template.
-Data source worksheet is responsible to store the data imported from the input files.
+Report worksheet is marked as the worksheet to be copied. Note that if any of the area on WIP template are set outside area to be copied, they will not be carried over to the Final report.
+
 * Final Report Worksheet
 > The final destination worksheet is usually located inside final template workbook.
-Final destination worksheet settings guide the formatted output.
-
-
+Final destination worksheet requires respective areas to be copied. Most of the formatting are assumed to be present already.
+**Any changes** on the WIP are fully reflected on the Final worksheet.
 
 The **general operation steps** are as follows:
 
-1. Load input files data onto the data source worksheet.
-2. Input data is used for calculations on the main operation worksheet.
-3. Formulas in formula row are used to process the customized calculations.
-4. Output results is put on halt while waiting for copy operation into the final template.
+1. Program assumes the both WIP and Final workbook template are in open state.
+2. Reporting worksheet data are turned into values only, converting any formulas and reference.
+3. The data is copied to Final template from WIP template.
 
 (TODO) Link to Data source Type operation object in the class notes list.
 
@@ -42,7 +41,7 @@ The **general operation steps** are as follows:
 
 ```
 ### ReportSettings
-This setting give basic set of information for the program's operation. It includes the following: 
+This setting includes basic information for reporting operation.
 
 #### WorksheetName
 This is the row that is designated for storing all the customized excel formula, the user could use to embed custom logic correspond to their own respective columns below the formula.
