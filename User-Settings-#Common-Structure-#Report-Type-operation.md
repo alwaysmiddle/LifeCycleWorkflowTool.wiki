@@ -20,7 +20,7 @@ The **general operation steps** are as follows:
 2. Reporting worksheet data are turned into values only, converting any formulas and reference.
 3. The data is copied to Final template from WIP template.
 
-(TODO) Link to Data source Type operation object in the class notes list.
+(TODO) Link to Report Type object in the class notes list.
 
 ***
 ### Example:
@@ -50,7 +50,7 @@ This is the row that is designated for storing all the customized excel formula,
 This is the row that is designated for referencing all the data source based on the main operation sheet's column name to extract data and calculate based on the logic supplied. Note that program print blank results if there are mismatching column names.
 
 #### ReadingAddress
-
+The area in Excel address to be copied from. The area excel address can not contain any special symbol such as '$' or sheet reference '!', this must be a valid excel range reference. The reference can be a single cell or more.
 
 ### FinalSettings:
 Name of the worksheet in WIP template.
