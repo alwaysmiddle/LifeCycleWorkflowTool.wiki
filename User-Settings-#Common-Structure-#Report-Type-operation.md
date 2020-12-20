@@ -44,7 +44,7 @@ The **general operation steps** are as follows:
 This setting includes basic information for reporting operation.
 
 #### WorksheetName
-This is the row that is designated for storing all the customized excel formula, the user could use to embed custom logic correspond to their own respective columns below the formula.
+The worksheet name present in WIP template, this reference can not contain misspelling nor incorrect capitalization. This reference name has to be exact copy. (Future update may nullify this requirement)
 
 #### DateAddress
 This is the row that is designated for referencing all the data source based on the main operation sheet's column name to extract data and calculate based on the logic supplied. Note that program print blank results if there are mismatching column names.
