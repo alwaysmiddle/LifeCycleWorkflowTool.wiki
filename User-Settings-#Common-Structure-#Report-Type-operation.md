@@ -28,6 +28,17 @@ The **general operation steps** are as follows:
 
 ```
 //JSON object for Basic Type operation settings
+"SummarySettings": {
+      "ReportSettings": {
+        "WorksheetName": "WF Summary Chart",
+        "DateAddress": "N5",
+        "ReadingAddress": "E1:BO118"
+      },
+      "FinalSettings": {
+        "WorksheetName": "Summary Chart",
+        "WritingAddress": "E1"
+      }
+    }
 
 ```
 ### WipSettings:
