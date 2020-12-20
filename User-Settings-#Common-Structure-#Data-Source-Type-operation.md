@@ -29,7 +29,7 @@ The **general operation steps** are as follows:
 ### Example:
 
 ```
-//JSON object for Basic Type operation settings
+//JSON object example for Data Source Type operation settings
 "InactiveUpcSettings": {
       "WipSettings": {
         "FormulaRow": 3,
