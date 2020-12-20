@@ -46,16 +46,17 @@ This setting includes basic information for reporting operation.
 The worksheet name present in WIP template, this reference can not contain misspelling nor incorrect capitalization. This reference name has to be exact copy. (Future update may nullify this requirement)
 
 #### DateAddress
-This is the row that is designated for referencing all the data source based on the main operation sheet's column name to extract data and calculate based on the logic supplied. Note that program print blank results if there are mismatching column names.
+This is the single cell reference that indicate the location of date on the respective reporting worksheet. This cell reflects the value that exist inside settings file. The date is stored as UTC format, but translated into Weekday-Month-Day-Year format in the worksheet.
+The reference can be a single cell or more. Both of these reference work as a single cell: "E1:E1", "E1".
 
 #### ReadingAddress
 The area in Excel address to be copied from. The area excel address can not contain any special symbol such as '$' or sheet reference '!', this must be a valid excel range reference. The reference can be a single cell or more. Both of these reference work as a single cell: "E1:E1", "E1".
 
 ### FinalSettings:
-Name of the worksheet in WIP template.
+The worksheet to be copied to in Final template.
 
 #### WorksheetName
-This row is used as the search row to find all the column headers to operate column wise operations. If any header is missing or mismatches from the header names pre-defined in the code, the program will crush.
+Name of the worksheet in Final template, this reference can not contain misspelling nor incorrect capitalization.
 
 #### WritingAddress
-This row is used as guideline for program to write its output after calculations. The end result of calculations are often 2-dimentional data tables that needs to be written to specific row. The column will be automatically matched based on the **HeaderRow** values read.
+The data copied from WIP template copied to, the copied dimension is 100% reflective of the data being copied.
