@@ -38,7 +38,6 @@ The **general operation steps** are as follows:
         "WritingAddress": "E1"
       }
     }
-
 ```
 ### ReportSettings
 This setting includes basic information for reporting operation.
