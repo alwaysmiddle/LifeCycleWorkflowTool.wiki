@@ -1,4 +1,4 @@
 ## TheBay
 
-* [Work In Progress template] link **under construction, not publicly visible**
-* [Final template] link **under construction, not publicly visible**
+* [Work In Progress template](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/Template-Details-%23TheBayWip)
+* [Final template](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/Template-Details-%23TheBayFinal)
