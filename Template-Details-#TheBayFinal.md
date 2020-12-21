@@ -4,10 +4,9 @@
 ## Table of Contents
 
 * [Template Overview](#template-overview)
-* [Workflow Summary Chart](#workflow-summary-chart)
-* [Details Product](#details-product)
-* [Inactive UPC](#inactive-upc)
-* [Inventory Value (Ttl inv)](#inventory-value)
+* [Summary Chart](#summary-chart)
+* [Workflow Details](#workflow-details)
+* [Additional Color Size Report](#additional-color-size-report)
 * [Not on site and Color Combined](#not-on-site-combined)
 
 ***
@@ -22,14 +21,12 @@
 <sub>* MM.DD.YY_Daily Workflow Report_Bay is the Final template.</sub>
 
 
-### Workflow Summary Chart
+### Summary Chart
 asdfasdfasfd
-### Details Product
+### Workflow Details
 adsfasdfs
-### Inactive Upc
+### Additional Color Size Report
 adsfasdf
-### Inventory Value
-asdfasdf
 ### Not On Site Combined
 asdfasdf
 
