@@ -28,13 +28,13 @@
 ### Additional Color Size Report
 [![Additional Color Size Report][additional-color-size]][additional-color-size]
 ### Not On Site Combined
-[![Not on site and Color Combined][nos-combined]][nos-combined]
+[WIP Not On Site Combined](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/Template-Details-%23TheBayWip/not-on-site-combined)
 
 <!-- MARKDOWN LINKS & IMAGES -->
 <!-- https://www.markdownguide.org/basic-syntax/#reference-style-links -->
 
 [final-template]: https://i.imgur.com/n8zN9SZ.png
-[summary-chart]: 
-[workflow-details]:
-[additional-color-size]:
+[summary-chart]: https://i.imgur.com/Hg81K3S.png
+[workflow-details]: https://i.imgur.com/Hg81K3S.png
+[additional-color-size]: https://i.imgur.com/Hg81K3S.png
 [nos-combined]: https://i.imgur.com/Hg81K3S.png
