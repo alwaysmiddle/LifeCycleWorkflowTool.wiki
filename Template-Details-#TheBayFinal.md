@@ -28,7 +28,7 @@
 ### Additional Color Size Report
 [![Additional Color Size Report][additional-color-size]][additional-color-size]
 ### Not On Site Combined
-[WIP Not On Site Combined](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/Template-Details-%23TheBayWip/not-on-site-combined)
+[WIP Not On Site Combined](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/Template-Details-%23TheBayWip/#not-on-site-combined)
 
 <!-- MARKDOWN LINKS & IMAGES -->
 <!-- https://www.markdownguide.org/basic-syntax/#reference-style-links -->
