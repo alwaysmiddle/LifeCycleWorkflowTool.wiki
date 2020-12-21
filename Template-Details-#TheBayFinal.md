@@ -37,4 +37,4 @@
 [summary-chart]: 
 [workflow-details]:
 [additional-color-size]:
-[nos-combined]:
+[nos-combined]: https://i.imgur.com/Hg81K3S.png
