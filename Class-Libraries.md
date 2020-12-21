@@ -1,12 +1,14 @@
-# Under construction
-
-This is demo for table of contents used for future class library construction.
-
-* [About the Project](#about-the-project)
+#### Under construction
+***
+## Table of contents for class library.
+* [Banner Operations](#about-the-project)
   * [General Structure](#general-structure)
   * [Deployment](#deployment)
-* [List of Classes](#list-of-classes)
-
+* [Process Management](#list-of-classes)
+* [Settings](#list-of-classes)
+* [Utilities](#list-of-classes)
+* [Class List in Alphabetical order]
+***
 <!-- ABOUT THE PROJECT -->
 ## About The Project
 Short description of the project inner structure
