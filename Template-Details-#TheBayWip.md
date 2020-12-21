@@ -15,13 +15,25 @@
 
 
 [![WIP Template Overview][WIP-template]][WIP-template]
--[screenshot] [Imgur](https://i.imgur.com/bF4M45C.png)
 
--list of worksheets
+##### [Template Link - Google drive](https://drive.google.com/drive/u/1/folders/1oBvzNBnUMoAudkQT08etvjZzfeWjcrGx)
+<sub>* BAY_DailyWorkflow_template is the WIP template.</sub>
 
--description of the each worksheet
+<sub>* MM.DD.YY_Daily Workflow Report_Bay is the Final template.</sub>
+
+
+### Workflow Summary Chart
+asdfasdfasfd
+### Details Product
+adsfasdfs
+### Inactive Upc
+adsfasdf
+### Inventory Value
+asdfasdf
+### Not On Site Combined
+asdfasdf
 
 <!-- MARKDOWN LINKS & IMAGES -->
 <!-- https://www.markdownguide.org/basic-syntax/#reference-style-links -->
 
-[WIP-template]: https://i.imgur.com/bF4M45C.png
+[WIP-template]: https://i.imgur.com/Je5BtlE.png
