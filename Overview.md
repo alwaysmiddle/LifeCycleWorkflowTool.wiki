@@ -6,8 +6,8 @@ Lifecycle workflow reports are generated on daily basis. Serves as primary repor
 
 In general the operation for all lifecycle workflow can be generalized to taking data from **an input file** and process them with predetermined formatted excel sheet inside the **work in progress (WIP)** template, then copy them to **final template**.
 
-* Link to Wip Template (TODO)
-* Link to Final Template (TODO)
+* [Wip Template](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/Template-Details-%23TheBayWip)
+* [Final Template](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/Template-Details-%23TheBayFinal#workflow-details)
 
 There are few variations of input files depending on the banner, but generally the number of input files are 3 to 4.
 
