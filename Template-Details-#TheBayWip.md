@@ -23,15 +23,15 @@
 
 
 ### Workflow Summary Chart
-[![Summary Chart][summary-chart]][summary-chart]]
+[![Summary Chart][summary-chart]][summary-chart]
 ### Details Product
-[![Summary Chart][summary-chart]][summary-chart]]
+[![Summary Chart][summary-chart]][summary-chart]
 ### Inactive Upc
-[![Summary Chart][summary-chart]][summary-chart]]
+[![Summary Chart][summary-chart]][summary-chart]
 ### Inventory Value
-[![Summary Chart][summary-chart]][summary-chart]]
+[![Summary Chart][summary-chart]][summary-chart]
 ### Not On Site Combined
-[![Summary Chart][summary-chart]][summary-chart]]
+[![Summary Chart][summary-chart]][summary-chart]
 
 <!-- MARKDOWN LINKS & IMAGES -->
 <!-- https://www.markdownguide.org/basic-syntax/#reference-style-links -->
