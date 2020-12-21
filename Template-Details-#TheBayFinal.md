@@ -22,11 +22,11 @@
 
 
 ### Summary Chart
-[![Summary Chart][summary-chart]][summary-chart]
+[![Summary Chart](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/Template-Details-%23TheBayWip/#workflow-summary-chart)
 ### Workflow Details
-[![Workflow Details][workflow-details]][workflow-details]
+[Workflow Details](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/Template-Details-%23TheBayWip/#details-product)
 ### Additional Color Size Report
-[![Additional Color Size Report][additional-color-size]][additional-color-size]
+[Additional Color Size Report](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/Template-Details-%23TheBayWip/#inventory-value)
 ### Not On Site Combined
 [WIP Not On Site Combined](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/Template-Details-%23TheBayWip/#not-on-site-combined)
 
@@ -34,7 +34,3 @@
 <!-- https://www.markdownguide.org/basic-syntax/#reference-style-links -->
 
 [final-template]: https://i.imgur.com/n8zN9SZ.png
-[summary-chart]: https://i.imgur.com/Hg81K3S.png
-[workflow-details]: https://i.imgur.com/Hg81K3S.png
-[additional-color-size]: https://i.imgur.com/Hg81K3S.png
-[nos-combined]: https://i.imgur.com/Hg81K3S.png
