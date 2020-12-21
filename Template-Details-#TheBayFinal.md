@@ -13,7 +13,7 @@
 ### Template Overview
 
 
-[![WIP Template Overview][WIP-template]][WIP-template]
+[![Final Template Overview][Final-template]][final-template]
 
 ##### [Template Link - Google drive](https://drive.google.com/drive/u/1/folders/1oBvzNBnUMoAudkQT08etvjZzfeWjcrGx)
 <sub>* BAY_DailyWorkflow_template is the WIP template.</sub>
@@ -22,15 +22,19 @@
 
 
 ### Summary Chart
-asdfasdfasfd
+[![Summary Chart][summary-chart]][summary-chart]
 ### Workflow Details
-adsfasdfs
+[![Workflow Details][workflow-details]][workflow-details]
 ### Additional Color Size Report
-adsfasdf
+[![Additional Color Size Report][additional-color-size]][additional-color-size]
 ### Not On Site Combined
-asdfasdf
+[![Not on site and Color Combined][nos-combined]][nos-combined]
 
 <!-- MARKDOWN LINKS & IMAGES -->
 <!-- https://www.markdownguide.org/basic-syntax/#reference-style-links -->
 
-[WIP-template]: https://i.imgur.com/n8zN9SZ.png
+[final-template]: https://i.imgur.com/n8zN9SZ.png
+[summary-chart]: 
+[workflow-details]:
+[additional-color-size]:
+[nos-combined]:
