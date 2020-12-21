@@ -1,6 +1,6 @@
 ## Work in progress(WIP) template
 
--[screenshot] [Imgur](https://imgur.com/bF4M45C)
+-[screenshot] [Imgur](https://i.imgur.com/bF4M45C.png)
 
 -list of worksheets
 
