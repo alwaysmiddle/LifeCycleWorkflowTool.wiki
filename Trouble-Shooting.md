@@ -1,1 +1,1 @@
-This section is dedicated to provide a list of FAQ for common issues in future operations.
+This section is dedicated to a list of FAQ for common issues in future operations.
