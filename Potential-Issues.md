@@ -1,1 +1,0 @@
-This is potential issue section, left by the developers for advanced users and future contributors to consider.
