@@ -22,7 +22,7 @@
 
 
 ### Summary Chart
-[![Summary Chart](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/Template-Details-%23TheBayWip/#workflow-summary-chart)
+[Summary Chart](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/Template-Details-%23TheBayWip/#workflow-summary-chart)
 ### Workflow Details
 [Workflow Details](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/Template-Details-%23TheBayWip/#details-product)
 ### Additional Color Size Report
