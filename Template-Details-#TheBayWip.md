@@ -21,6 +21,16 @@
 
 <sub>* MM.DD.YY_Daily Workflow Report_Bay is the Final template.</sub>
 
+This is the work in progress template which gets filled by the automation first. This template is where the main data calculations are done and processed. The changes on this particular template will be fully reflected to the Final template. 
+[Settings](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/User-Settings-%23Banner-%23TheBay) can be tweaked to guide the calculations the automation uses.
+
+The bay operations are split into four main operations include:
+* Details-Product Operation ([Data Source Operation](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/User-Settings-%23Common-Structure-%23Data-Source-Type-operation))
+* Inventory Value Evaluation Operation ([Basic Operation](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/User-Settings-%23Common-Structure-%23Basic-Type-operation))
+* Inactive Upc Operation ([Data Source Operation](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/User-Settings-%23Common-Structure-%23Data-Source-Type-operation))
+* Not-on-site Combined Operation ([Data Source Operation](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/User-Settings-%23Common-Structure-%23Data-Source-Type-operation))
+
+These four operations are named respectively after the four input files. The following sections will be diving into each worksheet and their settings in detail.
 
 ### Workflow Summary Chart
 [![WF WIP Summary Chart][workflow-summary-chart]][workflow-summary-chart]
