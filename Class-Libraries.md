@@ -7,7 +7,7 @@
 * [Process Management](#list-of-classes)
 * [Settings](#list-of-classes)
 * [Utilities](#list-of-classes)
-* [Class List in Alphabetical order]
+* [Class List in Alphabetical order](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/Class-Object-Compendium)
 ***
 <!-- ABOUT THE PROJECT -->
 ## About The Project
