@@ -23,22 +23,23 @@
 
 
 ### Workflow Summary Chart
-[![Summary Chart][summary-chart]][summary-chart]
+[![WF WIP Summary Chart][workflow-summary-chart]][workflow-summary-chart]
 ### Details Product
-[![Summary Chart][summary-chart]][summary-chart]
+[![Details Product][details-product]][details-product]
 ### Inactive Upc
-[![Summary Chart][summary-chart]][summary-chart]
+[![Inactive upc operation][inactive-upc]][inactive-upc]
 ### Inventory Value
-[![Summary Chart][summary-chart]][summary-chart]
+[![Inventory Value][inventory-value]][inventory-value]
 ### Not On Site Combined
-[![Summary Chart][summary-chart]][summary-chart]
+[![Not on site and colour worksheet][nos-combined]][nos-combined]
 
 <!-- MARKDOWN LINKS & IMAGES -->
 <!-- https://www.markdownguide.org/basic-syntax/#reference-style-links -->
 
 [WIP-template]: https://i.imgur.com/Je5BtlE.png
-[final-template]: https://i.imgur.com/n8zN9SZ.png
-[summary-chart]: https://i.imgur.com/Hg81K3S.png
-[workflow-details]: https://i.imgur.com/Hg81K3S.png
+[workflow-summary-chart]: https://i.imgur.com/eoEw4Ls.png
+[details-product]: https://i.imgur.com/1zzsTNw.png
+[inactive-upc]: https://i.imgur.com/PT87tMj.png
 [additional-color-size]: https://i.imgur.com/Hg81K3S.png
-[nos-combined]: https://i.imgur.com/Hg81K3S.png
+[inventory-value]: https://i.imgur.com/dwqpNMt.png
+[nos-combined]: https://i.imgur.com/qB3BSdl.png
