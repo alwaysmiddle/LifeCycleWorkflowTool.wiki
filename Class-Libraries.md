@@ -1,23 +1,26 @@
 #### Under construction
 ***
 ## Table of contents for class library.
-* [Banner Operations](#about-the-project)
+* [Banner Operations](#banner-operations)
   * [General Structure](#general-structure)
   * [Deployment](#deployment)
-* [Process Management](#list-of-classes)
-* [Settings](#list-of-classes)
-* [Utilities](#list-of-classes)
+* [Process Management](#process-management)
+* [Settings](#settings)
+* [Utilities](#utilities)
 * [Class in Alphabetical order](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/Class-Object-Compendium)
 ***
 <!-- ABOUT THE PROJECT -->
-## About The Project
-Short description of the project inner structure
+## Banner Operations
+Main section of code for the operations.
 
-### General Structure
-Descriptiong of the backend, frontend, and testing module.
+### Process Management
+Process management and termination of excel instances
 
-### Deployment
-Description of squirrel (tool used for deploying this project)
+### Settings
+Classes that construct user settings and program settings
 
-## List of Classes
-Dedicated page of objects used and their short description
+### Utilities
+Utilities classes 
+
+### Class Compendium
+[Dedicated page](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/Class-Object-Compendium) of objects used and their short description
