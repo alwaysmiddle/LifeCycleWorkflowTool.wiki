@@ -38,8 +38,8 @@
 
 [WIP-template]: https://i.imgur.com/Je5BtlE.png
 [workflow-summary-chart]: https://i.imgur.com/eoEw4Ls.png
-[details-product]: https://i.imgur.com/1zzsTNw.png
-[inactive-upc]: https://i.imgur.com/PT87tMj.png
+[details-product]: https://i.imgur.com/6QbwvfX.png
+[inactive-upc]: https://i.imgur.com/cqaLRWR.png
 [additional-color-size]: https://i.imgur.com/Hg81K3S.png
 [inventory-value]: https://i.imgur.com/dwqpNMt.png
 [nos-combined]: https://i.imgur.com/qB3BSdl.png
