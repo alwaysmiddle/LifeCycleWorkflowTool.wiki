@@ -60,7 +60,9 @@ Dedicated own page to this section.
 
 Inventory value is the basic type operation, therefore it does not require any data from inside the template. The data are read into the WIP template from the input file at the beginning of automation. The input file is then converted into a data table and joined together with data on the template via C# LINQ. 
 
-The format for this worksheet can not be changed inside **the reading address**, otherwise the data table will not be read correctly. The row with "SUM" as keyword indicate which column sum is calculated when output file is generated. The row for SUM keyword is not adjustable.
+The format for this worksheet can not be changed inside **the reading address**, otherwise the data table will not be read correctly. The "Total" row with "SUM" as keyword indicate which column total $ amount is calculated when output file is generated. The row for SUM keyword is not adjustable, nor can the "Total" keyword be deleted.
+
+The inventory value worksheet uses the category number to match 
 
 ***
 ### Not On Site Combined
