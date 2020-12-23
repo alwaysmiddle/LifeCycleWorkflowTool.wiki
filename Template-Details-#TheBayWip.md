@@ -58,6 +58,10 @@ Dedicated own page to this section.
 ### Inventory Value
 [![Inventory Value][inventory-value]][inventory-value]
 
+Inventory value is the basic type operation, therefore it does not require any data from inside the template. The data are read into the WIP template from the input file at the beginning of automation. The input file is then converted into a data table and joined together with data on the template via C# LINQ. 
+
+The format for this worksheet can not be changed inside **the reading address**, otherwise the data table will not be read correctly. The row with "SUM" as keyword indicate which column sum is calculated when output file is generated. The row for SUM keyword is not adjustable.
+
 ***
 ### Not On Site Combined
 [![Not on site and colour worksheet][nos-combined]][nos-combined]
