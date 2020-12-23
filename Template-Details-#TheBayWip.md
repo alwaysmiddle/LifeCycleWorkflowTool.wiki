@@ -48,6 +48,8 @@ The output settings can be found here for detailed explanation.
 ### Details Product
 [![Details Product][details-product]][details-product]
 
+Dedicated own page to this section.
+
 ***
 ### Inactive Upc
 [![Inactive upc operation][inactive-upc]][inactive-upc]
