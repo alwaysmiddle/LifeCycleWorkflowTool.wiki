@@ -47,10 +47,16 @@ The output settings can be found here for detailed explanation.
 ***
 ### Details Product
 [![Details Product][details-product]][details-product]
+
+***
 ### Inactive Upc
 [![Inactive upc operation][inactive-upc]][inactive-upc]
+
+***
 ### Inventory Value
 [![Inventory Value][inventory-value]][inventory-value]
+
+***
 ### Not On Site Combined
 [![Not on site and colour worksheet][nos-combined]][nos-combined]
 
