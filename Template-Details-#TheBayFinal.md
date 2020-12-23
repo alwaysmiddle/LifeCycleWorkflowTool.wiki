@@ -20,15 +20,27 @@
 
 <sub>* MM.DD.YY_Daily Workflow Report_Bay is the Final template.</sub>
 
-
+***
 ### Summary Chart
 [Summary Chart](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/Template-Details-%23TheBayWip/#workflow-summary-chart)
+
+***
 ### Workflow Details
-[Workflow Details](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/Template-Details-%23TheBayWip/#details-product)
+The final version of worksheet is relatively simple, the settings do not contain any caveat. Only "Worksheet Name" settings need to match exactly with the name inside Final Template for operation to be successful. When WIP template finishes all related calculations, a copy operation will be queued at the end of "Summary Chart" operation, which then copies the content of corresponding data into the Final template.
+
+For more information, please refer to [Workflow Details](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/Template-Details-%23TheBayWip/#details-product).
+
+***
 ### Additional Color Size Report
-[Additional Color Size Report](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/Template-Details-%23TheBayWip/#inventory-value)
+The final version of worksheet is relatively simple, the settings do not contain any caveat. Only "Worksheet Name" settings need to match exactly with the name inside Final Template for operation to be successful. When WIP template finishes all related calculations, a copy operation will be queued at the end of "Summary Chart" operation, which then copies the content of corresponding data into the Final template.
+
+For more information, please refer to [Additional Color Size Report](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/Template-Details-%23TheBayWip/#inventory-value).
+
+***
 ### Not On Site Combined
-[WIP Not On Site Combined](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/Template-Details-%23TheBayWip/#not-on-site-combined)
+The final version of worksheet is relatively simple, the settings do not contain any caveat. Only "Worksheet Name" settings need to match exactly with the name inside Final Template for operation to be successful. When WIP template finishes all related calculations, a copy operation will be queued at the end of "Summary Chart" operation, which then copies the content of corresponding data into the Final template.
+
+For more information, please refer to [WIP Not On Site Combined](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/Template-Details-%23TheBayWip/#not-on-site-combined).
 
 <!-- MARKDOWN LINKS & IMAGES -->
 <!-- https://www.markdownguide.org/basic-syntax/#reference-style-links -->
