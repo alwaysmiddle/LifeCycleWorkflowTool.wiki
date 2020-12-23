@@ -76,5 +76,5 @@ The inventory value worksheet uses the category number to match
 [details-product]: https://i.imgur.com/6QbwvfX.png
 [inactive-upc]: https://i.imgur.com/cqaLRWR.png
 [additional-color-size]: https://i.imgur.com/Hg81K3S.png
-[inventory-value]: https://i.imgur.com/dwqpNMt.png
+[inventory-value]: https://i.imgur.com/zdUFEyO.png
 [nos-combined]: https://i.imgur.com/qB3BSdl.png
