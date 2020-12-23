@@ -62,7 +62,7 @@ Inventory value is the basic type operation, therefore it does not require any d
 
 The format for this worksheet can not be changed inside **the reading address**, otherwise the data table will not be read correctly. The "Total" row with "SUM" as keyword indicate which column total $ amount is calculated when output file is generated. The row for SUM keyword is not adjustable, nor can the "Total" keyword be deleted.
 
-The inventory value worksheet uses the category number to match 
+The inventory value worksheet uses the category number to match the correct rows together. The name column of the category will not be accounted in the output calculations.
 
 ***
 ### Not On Site Combined
