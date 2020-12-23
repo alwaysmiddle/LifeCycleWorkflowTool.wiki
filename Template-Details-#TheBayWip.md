@@ -10,9 +10,9 @@
 * [Inventory Value (Ttl inv)](#inventory-value)
 * [Not on site and Color Combined](#not-on-site-combined)
 
+
 ***
 ### Template Overview
-
 
 [![WIP Template Overview][WIP-template]][WIP-template]
 
@@ -32,8 +32,19 @@ The bay operations are split into four main operations include:
 
 These four operations are named respectively after the four input files. The following sections will be diving into each worksheet and their settings in detail.
 
+***
 ### Workflow Summary Chart
 [![WF WIP Summary Chart][workflow-summary-chart]][workflow-summary-chart]
+
+The purpose of summary chart worksheet is relatively simple. 
+
+The summary chart includes a data table that consolidate all the relevant information regarding the bay workflow. The formulas embedded are calculated during the automation calculations. The data stored will be **converted to values only** upon finishing the calculations in the program. These conversions will also include the hidden ranges present. The calculations are only calculated **Last** after all other operations are completed.
+
+The output settings can be found here for detailed explanation.
+
+[Link to explanation about user settings here]()
+
+***
 ### Details Product
 [![Details Product][details-product]][details-product]
 ### Inactive Upc
