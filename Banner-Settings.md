@@ -2,7 +2,9 @@
 ## Table of Contents
 
 * [Banner Settings Overview](#banner-settings-overview)
-* [WipWbValuesOnly](#WipWbValuesOnly)
+
+* [Banner Special Settings](#banner-special-settings)
+  * [WipWbValuesOnly](#WipWbValuesOnly)
 
 
 #### WipWbValuesOnly
