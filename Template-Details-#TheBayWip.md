@@ -21,7 +21,9 @@
 
 <sub>* MM.DD.YY_Daily Workflow Report_Bay is the Final template.</sub>
 
-This is the work in progress template which gets filled by the automation first. This template is where the main data calculations are done and processed. The changes on this particular template will be fully reflected to the Final template. 
+The work in progress or WIP template is the intermediate step to generate the clean output file.
+
+The WIP template which gets filled by the automation first. This template is where the main data calculations are done and processed. The changes on this particular template will be fully reflected to the Final template. 
 [Settings](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/User-Settings-%23Banner-%23TheBay) can be tweaked to guide the calculations the automation uses.
 
 The bay operations are split into four main operations include:
