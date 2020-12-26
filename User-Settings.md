@@ -1,4 +1,4 @@
-Banners:
+Banners Specific Settings:
 
 * [TheBay](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/User-Settings-%23Banner-%23TheBay)
 
