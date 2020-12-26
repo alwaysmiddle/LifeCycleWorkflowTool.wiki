@@ -1,4 +1,4 @@
-## Work in progress(WIP) template
+## Work in progress(Final) template
 ***
 <!-- TABLE OF CONTENTS -->
 ## Table of Contents
