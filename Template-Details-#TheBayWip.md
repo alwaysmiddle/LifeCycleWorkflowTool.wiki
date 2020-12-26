@@ -42,8 +42,6 @@ The summary chart includes a data table that consolidate all the relevant inform
 
 The [output settings](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/User-Settings-%23Common-Structure-%23Report-Type-operation#ReadingAddress) is explained in detail on separate section.
 
-[Link to explanation about user settings here]()
-
 ***
 ### Details Product
 [![Details Product][details-product]][details-product]
