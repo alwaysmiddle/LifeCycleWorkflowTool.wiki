@@ -70,7 +70,11 @@ The inventory value worksheet uses the category number to match the correct rows
 ### Not On Site Combined
 [![Not on site and colour worksheet][nos-combined]][nos-combined]
 
-Not on site is a data source type operation worksheet. However, this worksheet is special in the sense that it's data source are located on its own worksheet without a separate worksheet to load its data. The formulas are embedded in the first row as default. The automated script will load input data into this worksheet, then do required calculations. The values will not be converted to values only unless the [WipWbValuesOnly](TODO, link to user settings) setting is set to "true".
+Not on site is a data source type operation worksheet. 
+
+However, this worksheet is special in the sense that it's data source are located on its own worksheet without a separate worksheet to load its data. The formulas are embedded in the first row as default. The automated script will load input data into this worksheet, then do required calculations. 
+
+The values will not be converted to values only unless the [WipWbValuesOnly](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/Banner-Settings#WipWbValuesOnly) setting is set to "true".
 
 <!-- MARKDOWN LINKS & IMAGES -->
 <!-- https://www.markdownguide.org/basic-syntax/#reference-style-links -->
