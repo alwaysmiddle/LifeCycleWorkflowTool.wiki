@@ -39,7 +39,9 @@ The temporary templates are opened awaiting for input files to be processed.
 
 #### Settings Options
 
-Settings are divided into banner settings and worksheet settings.
+Settings are divided into banner settings and worksheet settings. The following describe general functionalities each settings serve.
+
+In each banner's settings, there are common components that are shared by all the banners. Each banner will have some unique settings associated, for full information, please refer to [Settings Section](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/User-Settings)
 
 ##### Banner Settings
 * Date
