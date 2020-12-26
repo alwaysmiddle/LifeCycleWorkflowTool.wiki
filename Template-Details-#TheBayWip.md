@@ -40,7 +40,7 @@ The purpose of summary chart worksheet is relatively simple.
 
 The summary chart includes a data table that consolidate all the relevant information regarding the bay workflow. The formulas embedded are calculated during the automation calculations. The data stored will be **converted to values only** upon finishing the calculations in the program. These conversions will also include the hidden ranges present. The calculations are only calculated **Last** after all other operations are completed.
 
-The output settings can be found here for detailed explanation.
+The [output settings](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/User-Settings-%23Common-Structure-%23Report-Type-operation#ReadingAddress) is explained in detail on separate section.
 
 [Link to explanation about user settings here]()
 
