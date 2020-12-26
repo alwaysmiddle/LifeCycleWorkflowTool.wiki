@@ -2,6 +2,7 @@ General walkthrough of the entire thebay settings and what they are meant to do.
 
 **under construction, not publicly visible:**
 
+* Summary Chart
 * UPC
 * inventory value settings
 * Workflow settings
