@@ -22,7 +22,11 @@
 
 ***
 ### Summary Chart
-[Summary Chart](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/Template-Details-%23TheBayWip/#workflow-summary-chart)
+The purpose of summary chart worksheet is relatively simple. 
+
+The summary chart includes a data table that consolidate all the relevant information regarding the bay workflow. The formulas embedded are calculated during the automation calculations. The data stored will be **converted to values only** upon finishing the calculations in the program. These conversions will also include the hidden ranges present. The calculations are only calculated **Last** after all other operations are completed.
+
+To tweak the reporting area, and output locations, please follow the direction [here](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/User-Settings-%23Common-Structure-%23Report-Type-operation#ReportSettings) for all report operations.
 
 ***
 ### Workflow Details
