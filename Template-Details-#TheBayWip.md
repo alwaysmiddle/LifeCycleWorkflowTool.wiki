@@ -32,7 +32,9 @@ The bay operations are split into four main operations include:
 
 These four operations are named respectively after the four input files. The following sections will be diving into each worksheet and their settings in detail.
 
-***
+*** 
+<!--Summary Chart-->
+
 ### Workflow Summary Chart
 [![WF WIP Summary Chart][workflow-summary-chart]][workflow-summary-chart]
 
@@ -40,9 +42,11 @@ The purpose of summary chart worksheet is relatively simple.
 
 The summary chart includes a data table that consolidate all the relevant information regarding the bay workflow. The formulas embedded are calculated during the automation calculations. The data stored will be **converted to values only** upon finishing the calculations in the program. These conversions will also include the hidden ranges present. The calculations are only calculated **Last** after all other operations are completed.
 
-The [output settings](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/User-Settings-%23Common-Structure-%23Report-Type-operation#ReadingAddress) is explained in detail on separate section.
+To tweak the reporting area, and output locations, please follow the direction [here](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/User-Settings-%23Common-Structure-%23Report-Type-operation#ReportSettings) for all report operations.
 
 ***
+<!--Details_Product-->
+
 ### Details Product
 [![Details Product][details-product]][details-product]
 
@@ -50,6 +54,7 @@ Dedicated own page to this section.
 
 ***
 <!--Inactive_UPC-->
+
 ### Inactive Upc
 [![Inactive upc operation][inactive-upc]][inactive-upc]
 
@@ -65,6 +70,7 @@ The values will not be converted to values only unless the [WipWbValuesOnly](htt
 
 ***
 <!--Ttl_inv-->
+
 ### Inventory Value
 [![Inventory Value][inventory-value]][inventory-value]
 
@@ -76,6 +82,7 @@ The inventory value worksheet uses the category number to match the correct rows
 
 ***
 <!--NOS Combined-->
+
 ### Not On Site Combined
 [![Not on site and colour worksheet][nos-combined]][nos-combined]
 
@@ -84,6 +91,7 @@ Not on site is a data source type operation worksheet.
 However, this worksheet is special in the sense that it's data source are located on its own worksheet without a separate worksheet to load its data. The formulas are embedded in the first row as default. The automated script will load input data into this worksheet, then do required calculations. 
 
 The values will not be converted to values only unless the [WipWbValuesOnly](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/Banner-Settings#WipWbValuesOnly) setting is set to "true".
+
 
 <!-- MARKDOWN LINKS & IMAGES -->
 <!-- https://www.markdownguide.org/basic-syntax/#reference-style-links -->
