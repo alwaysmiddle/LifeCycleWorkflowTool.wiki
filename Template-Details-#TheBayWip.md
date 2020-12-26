@@ -16,10 +16,10 @@
 
 [![WIP Template Overview][WIP-template]][WIP-template]
 
-##### [Template Link - Google drive](https://drive.google.com/drive/u/1/folders/1oBvzNBnUMoAudkQT08etvjZzfeWjcrGx)
-<sub>* BAY_DailyWorkflow_template is the WIP template.</sub>
+##### [Template Link - Google drive](https://drive.google.com/drive/u/1/folders/1oBvzNBnUMoAudkQT08etvjZzfeWjcrGx) 
+   > <sub>* BAY_DailyWorkflow_template is the WIP template.</sub>
 
-<sub>* MM.DD.YY_Daily Workflow Report_Bay is the Final template.</sub>
+   > <sub>* MM.DD.YY_Daily Workflow Report_Bay is the Final template.</sub>
 
 The work in progress or WIP template is the intermediate step to generate the clean output file.
 
