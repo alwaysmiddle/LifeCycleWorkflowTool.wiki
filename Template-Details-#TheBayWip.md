@@ -51,12 +51,22 @@ The output settings can be found here for detailed explanation.
 Dedicated own page to this section.
 
 ***
+<!--Inactive_UPC-->
 ### Inactive Upc
 [![Inactive upc operation][inactive-upc]][inactive-upc]
 
+Not on site is a data source type operation worksheet. This operation will follow general steps of any [Data Source Operation](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/User-Settings-%23Common-Structure-%23Data-Source-Type-operation).
 
+The worksheet "UPC_Looker" is the data storage, after the data are loaded into the main operation worksheet "Inactive_UPC", calculation will take into account of the formula row which should be default to **row 2**.
+
+"Inactive UPC" worksheet does not contain complex formulas rows, most of the operations are straight forward.
+
+During the copy operation to the final template, only the reading address are copied. Please adjust the desired copy area if the formats are changed.
+
+The values will not be converted to values only unless the [WipWbValuesOnly](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/Banner-Settings#WipWbValuesOnly) setting is set to "true".
 
 ***
+<!--Ttl_inv-->
 ### Inventory Value
 [![Inventory Value][inventory-value]][inventory-value]
 
@@ -67,6 +77,7 @@ The format for this worksheet can not be changed inside **the reading address**,
 The inventory value worksheet uses the category number to match the correct rows together. The names inside "Metrics" column will not be accounted in the output calculations.
 
 ***
+<!--NOS Combined-->
 ### Not On Site Combined
 [![Not on site and colour worksheet][nos-combined]][nos-combined]
 
