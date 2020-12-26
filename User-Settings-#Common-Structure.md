@@ -1,7 +1,7 @@
 ### These following components are shared by all banners 
 
 ##### Banner Settings
-* Banner Settings
+* Common Banner Settings
 
 ##### Worksheet Settings
 * [Basic Type operation](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/User-Settings-%23Common-Structure-%23Basic-Type-operation)
