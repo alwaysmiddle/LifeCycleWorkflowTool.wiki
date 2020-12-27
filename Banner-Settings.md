@@ -24,6 +24,7 @@ Below is a list of settings names explained in detail.
 
 ***
 ## Banner Common Settings
+Individual settings offered for customization:
 
 #### WIP and Final OutputDirectory
 This field is where output file will be copied to after calculation. The default location is set to current user's desktop. This setting should be set to a valid folder location. 
