@@ -52,7 +52,7 @@ To tweak the reporting area, and output locations, please follow the direction [
 ### Details Product
 [![Details Product][details-product]][details-product]
 
-Dedicated own page to this section.
+This is the main operation needed to generate the Summary Chart. More details can be found on the [Dedicated Page](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/Template-Details-%23TheBayWip-%23DetailsProduct).
 
 ***
 <!--Inactive_UPC-->
