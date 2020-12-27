@@ -29,5 +29,7 @@ Below is a list of settings names explained in detail.
 #### Banner Enum
 #### Input Filename
 #### Template Fullname
+#### Banner Password
 #### WipWbValuesOnly
 Convert all operation data into values only, this operation will be performed as the last step to ensure all calculation precedence are followed properly according to workflow original design.
+#### Worksheet Settings
