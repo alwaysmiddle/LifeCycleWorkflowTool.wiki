@@ -43,6 +43,6 @@ This region's data will always be values only, as the calculations require the d
 
 <!-- MARKDOWN LINKS & IMAGES -->
 <!-- https://www.markdownguide.org/basic-syntax/#reference-style-links -->
-[details-product]: https://i.imgur.com/76eyy1U.png
-[details-product-special-rows]: https://i.imgur.com/6QbwvfX.png
+[details-product]: https://i.imgur.com/6QbwvfX.png
+[details-product-special-rows]: https://i.imgur.com/76eyy1U.png
 [details-product-worksheet-regions]: https://i.imgur.com/nAgYr4p.png
