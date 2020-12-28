@@ -22,6 +22,8 @@ The data source sheet is hosting most of the raw data read from the input file. 
 
 The names of reference row **must match** the exact spelling and case of the column names located on the **"Looker_data"** worksheet.
 
+**Specials Rows** and **Important Regions** will be discussed below.
+
 ***
 ### Special Rows
 [![Special Rows][details-product-special-rows]][details-product-special-rows]
