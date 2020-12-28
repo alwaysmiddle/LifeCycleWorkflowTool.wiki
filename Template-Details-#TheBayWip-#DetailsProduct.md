@@ -6,9 +6,17 @@
 * [Worksheet Overview](#worksheet-overview)
 * [Special Rows](#special-rows)
 * [Important Worksheet Regions](#important-worksheet-regions)
-* [Formula Row Keyword List](#formula-value)
+* [Formula Row Keyword List](#formula-keywords)
 
 ### Worksheet Overview
+[![Details Product Worksheet Overview][details-product]][details-product]
 ### Special Rows
+[![Special Rows][details-product-special-rows]][details-product-special-rows]
 ### Important Worksheet Regions
-### Formula Value
+[![Worksheet Regions][details-product-worksheet-regions]][details-product-worksheet-regions]
+### Formula Keywords
+
+<!-- MARKDOWN LINKS & IMAGES -->
+<!-- https://www.markdownguide.org/basic-syntax/#reference-style-links -->
+[details-product]: https://i.imgur.com/6QbwvfX.png
+[details-product-special-rows]
