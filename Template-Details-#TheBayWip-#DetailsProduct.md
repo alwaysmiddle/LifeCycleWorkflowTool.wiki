@@ -19,4 +19,5 @@
 <!-- MARKDOWN LINKS & IMAGES -->
 <!-- https://www.markdownguide.org/basic-syntax/#reference-style-links -->
 [details-product]: https://i.imgur.com/6QbwvfX.png
-[details-product-special-rows]
+[details-product-special-rows]: https://i.imgur.com/erMgUQG.png
+[details-product-worksheet-regions]: https://i.imgur.com/nAgYr4p.png
