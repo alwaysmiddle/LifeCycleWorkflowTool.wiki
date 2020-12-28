@@ -32,6 +32,12 @@ The names of reference row **must match** the exact spelling and case of the col
 ### Important Worksheet Regions
 [![Worksheet Regions][details-product-worksheet-regions]][details-product-worksheet-regions]
 
+**When changing the template**, there is the special region that exists in the worksheet which the order of columns **must be preserved**. This is due to the implementation of the special rule for TheBay banner, it requires tuning of the re-work status from "Copy" department. This region can be moved together as bundle of 5 columns, otherwise there are not other restrictions on changing the template.
+
+This region is 5 columns wide which include "Rework_Status", "Rollup_Complete", "Workflow Exception Type", "Current_Workflow_Status", and "Current Team".
+
+This region's data will always be values only, as the calculations require the data to be values only in the intermediate steps, formulas will not be preserved.
+
 ***
 ### Formula Keywords
 
