@@ -10,10 +10,27 @@
 
 ### Worksheet Overview
 [![Details Product Worksheet Overview][details-product]][details-product]
+
+The details product worksheet is where most of the main calculation take place for the summary chart. It also makes up most of the data hosted in this worksheet process. The calculation that guiding the rows are fairly complex, and the formulas needed to be flexible and future proof. The users of this worksheet will require to understand its basic structure before tweaking the template.
+
+The components of this worksheet is divided into the following parts:
+* Special Rows
+* Important Regions that follows specific rules
+* Data source sheet
+
+The data source sheet is hosting most of the raw data read from the input file. The default name of the worksheet is called **"Looker_data"**. The reference row(defaulted to row 4) stores all the corresponding column names from the data source sheet on the details-product worksheet. This row helps the automation script to find the correct columns to copy over and base its calculations on.
+
+The names of reference row **must match** the exact spelling and case of the column names located on the **"Looker_data"** worksheet.
+
+***
 ### Special Rows
 [![Special Rows][details-product-special-rows]][details-product-special-rows]
+
+***
 ### Important Worksheet Regions
 [![Worksheet Regions][details-product-worksheet-regions]][details-product-worksheet-regions]
+
+***
 ### Formula Keywords
 
 <!-- MARKDOWN LINKS & IMAGES -->
