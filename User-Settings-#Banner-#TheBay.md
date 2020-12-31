@@ -104,6 +104,11 @@ Example:
     }
 ```
 #### Workflow Details Product
+This operation is a [Data Source Type Operation](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/User-Settings-%23Common-Structure-%23Data-Source-Type-operation), thus it follows all the rules of such operation.
+
+* "ReadingAddress" in "WipSettings" and "WritingAddress" in "FinalSettings" are the settings that modify the locations of being read and copied in the WIP to Final output transition. "ReadingAddress" requires a valid excel address, if the address left to be columns only like the example below, the rows copied will start at "WritingRow" in the "WipSettings".
+* "WorksheetName" in "DataSourceSettings" will be used as the worksheet name to match the column names in the "ReferenceRow".
+
 ```
 "WorkflowSettings": {
       "WipSettings": {
