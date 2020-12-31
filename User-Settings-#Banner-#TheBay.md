@@ -1,5 +1,3 @@
-**Some sections are under construction, not publicly visible:**
-***
 # TheBay Settings
 ***
 <!-- TABLE OF CONTENTS -->
