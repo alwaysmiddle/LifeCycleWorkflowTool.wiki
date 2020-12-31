@@ -16,7 +16,7 @@ This is the main section to serve as starting point to advanced usage Workflow A
  * [Template Details](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/Template-Details)
 
 
-##### Class objects library to provide brief explanation for future development.
+##### Class objects library for developers.
  * [Class Libraries](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/Class-Libraries)
 
 ##### FAQ for common problems.
