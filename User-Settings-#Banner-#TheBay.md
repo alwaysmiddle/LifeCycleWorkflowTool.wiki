@@ -177,6 +177,7 @@ This operation is a [Data Source Type Operation](https://github.com/alwaysmiddle
 
 * "ReadingAddress" in "WipSettings" and "WritingAddress" in "FinalSettings" are the settings that modify the locations of being read and copied in the WIP to Final output transition. "ReadingAddress" requires a valid excel address, if the address left to be columns only like the example below, the rows copied will start at "WritingRow" in the "WipSettings".
 * "WorksheetName" in "DataSourceSettings" will be used as the worksheet name to match the column names in the "ReferenceRow".
+* When "WorksheetName" in both "WipSettings" and "DataSourceSettings" are the same, it is assumed there is no independent data hosting worksheet, and column data matching is not performed.
 
 ```
 Example: 
