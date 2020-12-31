@@ -28,6 +28,23 @@ The names of reference row **must match** the exact spelling and case of the col
 ### Special Rows
 [![Special Rows][details-product-special-rows]][details-product-special-rows]
 
+There are few special rows to consider in all the details product worksheet for all banners. TheBay banner has following special rows:
+
+* Formula Row
+* Reference Row
+* Header Row
+
+##### Formula Row:
+The formula row include formulas that can be customized for calculations. The automation script will apply formulas inside formula to the column directly below to every row up to the end of data region. Therefore the user has the freedom to customize any calculation they wish, the functionality resembles "dragging down" of formula row. 
+
+Additionally, there are specialized keywords embedded inside the Formula row to improve readability. For full list, please refer to [Formula Row Keyword List](#formula-keywords).
+
+##### Reference Row:
+The reference row contains the name of columns the data sheet of details product suppose to process from. The names of each column has to be matched exactly, else a blank column will be produced. 
+
+##### Header Row:
+The official "Title" row, this row is used as reference for writing data and applications of excel formulas. 
+
 ***
 ### Important Worksheet Regions
 [![Worksheet Regions][details-product-worksheet-regions]][details-product-worksheet-regions]
@@ -42,7 +59,8 @@ This region's data will always be values only, as the calculations require the d
 ### Formula Keywords
 
 The details product page formula row have special keyword that encapsulate an operation to improve readability of the template. The keyword replaced old excel worksheet formulas that are both clunky and slow.
-[Keyword List](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/Template-Details-%23Formula-Row-Keyword-List)
+
+**For the full descriptions**, please refer to [Keyword List](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/Template-Details-%23Formula-Row-Keyword-List).
 
 <!-- MARKDOWN LINKS & IMAGES -->
 <!-- https://www.markdownguide.org/basic-syntax/#reference-style-links -->
