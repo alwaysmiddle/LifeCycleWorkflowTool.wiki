@@ -30,9 +30,9 @@ The names of reference row **must match** the exact spelling and case of the col
 
 There are few special rows to consider in all the details product worksheet for all banners. TheBay banner has following special rows:
 
-* Formula Row
-* Reference Row
-* Header Row
+* Formula Row (3rd row by default)
+* Reference Row (4th row by default)
+* Header Row (7th row by default)
 
 ##### Formula Row:
 The formula row include formulas that can be customized for calculations. The automation script will apply formulas inside formula to the column directly below to every row up to the end of data region. Therefore the user has the freedom to customize any calculation they wish, the functionality resembles "dragging down" of formula row. 
