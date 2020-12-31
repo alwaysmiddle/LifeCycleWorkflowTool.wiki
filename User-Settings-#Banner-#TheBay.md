@@ -162,7 +162,11 @@ Example:
     }
 ```
 #### Inventory Value
+* The "ReadingAddress" is the default area of original table, this format of inventory value is hard coded, therefore its columns can not be moved around.
+
 ```
+Example: 
+
 "BitreportSettings": {
       "WipSettings": {
         "WorksheetName": "Ttl_Inv",
