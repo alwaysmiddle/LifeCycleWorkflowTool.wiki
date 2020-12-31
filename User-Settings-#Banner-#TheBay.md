@@ -30,7 +30,11 @@ General walkthrough of the entire thebay settings and what they are meant to do.
 ##### Output Directory
 ##### DefaulOutputFilename
 ##### OutputDate
+This date format is in UTC format, the date will be reflected directly in the summary chart date cell(Default to be N1).
+
 ##### Banner
+TheBay is represented by 0, do not change this number.
+
 ##### InputFilename
 ##### TemplateFullname
 ##### BannerPassword
