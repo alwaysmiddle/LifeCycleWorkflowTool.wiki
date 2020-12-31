@@ -27,25 +27,66 @@
 General walkthrough of the entire thebay settings and what they are meant to do.
 
 ### TheBay Banner Settings:
-##### Output Directory
-##### DefaulOutputFilename
-##### OutputDate
+#### Output Directory
+This is the directory where output files will be copied to after the automation finished executing.
+
+Default path is current user's Desktop as two separate output files in the respective template's file format.
+If the folder directory is a network location, the user will be required to be connected for automation to run correctly.
+
+When changing this address **manually**, please make sure the path address is formatted with **double back slash**. 
+
+Example: 
+
+```
+"WipOutputDirectory": "C:\\Users\\Middle\\Desktop",
+"FinalOutputDirectory": "C:\\Users\\Middle\\Desktop",
+```
+
+#### DefaulOutputFilename
+This is the prefix filename that appear on the output files. 
+
+The default value is "TheBay_Daily_Workflow", it can be changed into any alphanumeric value.
+
+#### OutputDate
+This is the date appear after "DefaulOutputFilename" in the output file name.
+
 This date format is in UTC format, the date will be reflected directly in the summary chart date cell(Default to be N1).
 
-##### Banner
+#### Banner
 TheBay is represented by 0, do not change this number.
 
-##### InputFilename
-##### TemplateFullname
-##### BannerPassword
-##### WipWbValuesOnly
+#### InputFilename
+Default value is empty, these fields expect valid file locations. The following inputs also expect fixed file format:
+```
+"InputFilenameWorkflow": ".csv"
+"InputFilenameInactiveUpc": ".csv"
+"InputFilenameBitReport": ".csv", ".xlsx"
+"InputFilenameNosCombined": ".csv"
+```
+If the folder directory is a network location, the user will be required to be connected for automation to run correctly.
 
+When changing this address **manually**, please make sure the path address is formatted with **double back slash**. 
+
+#### TemplateFullname
+Template support ".xlsx" and ".xlsm" formats.
+
+If the folder directory is a network location, the user will be required to be connected for automation to run correctly.
+
+When changing this address **manually**, please make sure the path address is formatted with **double back slash**. 
+#### BannerPassword
+This is the password that protects edit privileges on the "Final" output file, "WIP" output file is not affected by this.
+
+#### WipWbValuesOnly
+```
+"true" - When set to true, WIP output file will only include values, all formulas will be converted to values. This is the default behavior.
+"false" - When set to false, WIP output file will include formulas instead of values. Useful for testing and validation.
+```
 ### TheBay Worksheet Settings:
-##### Summary Chart
-##### Workflow Details Product
-##### Inactive UPC
-##### Inventory Value
-##### NOS Combined
+#### Summary Chart
+#### Workflow Details Product
+#### Inactive UPC
+#### Inventory Value
+#### NOS Combined
 
 
 ### For Common Components refer to:
