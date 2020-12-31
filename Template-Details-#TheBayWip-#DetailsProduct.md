@@ -41,6 +41,9 @@ This region's data will always be values only, as the calculations require the d
 ***
 ### Formula Keywords
 
+The details product page formula row have special keyword that encapsulate an operation to improve readability of the template. The keyword replaced old excel worksheet formulas that are both clunky and slow.
+[Keyword List](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/Template-Details-%23Formula-Row-Keyword-List)
+
 <!-- MARKDOWN LINKS & IMAGES -->
 <!-- https://www.markdownguide.org/basic-syntax/#reference-style-links -->
 [details-product]: https://i.imgur.com/6QbwvfX.png
