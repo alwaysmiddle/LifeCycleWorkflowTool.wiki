@@ -83,12 +83,96 @@ This is the password that protects edit privileges on the "Final" output file, "
 ```
 ### TheBay Worksheet Settings:
 #### Summary Chart
+```
+"SummarySettings": {
+      "ReportSettings": {
+        "WorksheetName": "WF Summary Chart",
+        "DateAddress": "N5",
+        "ReadingAddress": "E1:BO118"
+      },
+      "FinalSettings": {
+        "WorksheetName": "Summary Chart",
+        "WritingAddress": "E1"
+      }
+    }
+```
 #### Workflow Details Product
+```
+"WorkflowSettings": {
+      "WipSettings": {
+        "FormulaRow": 3,
+        "ReferenceRow": 4,
+        "WorksheetName": "Details_Products",
+        "HeaderRow": 7,
+        "WritingRow": 8,
+        "ReadingAddress": "A:BT"
+      },
+      "FinalSettings": {
+        "WorksheetName": "Workflow Details",
+        "WritingAddress": "A4"
+      },
+      "DataSourceSettings": {
+        "HeaderRow": 1,
+        "WritingRow": 1,
+        "WorksheetName": "Looker_Data"
+      }
+    }
+```
 #### Inactive UPC
+```
+"InactiveUpcSettings": {
+      "WipSettings": {
+        "FormulaRow": 3,
+        "ReferenceRow": 4,
+        "WorksheetName": "Inactive_UPC",
+        "HeaderRow": 7,
+        "WritingRow": 8,
+        "ReadingAddress": "A:AS"
+      },
+      "FinalSettings": {
+        "WorksheetName": "Additional Color Sizes Report",
+        "WritingAddress": "A4"
+      },
+      "DataSourceSettings": {
+        "HeaderRow": 1,
+        "WritingRow": 1,
+        "WorksheetName": "UPC_Looker"
+      }
+    }
+```
 #### Inventory Value
+```
+"BitreportSettings": {
+      "WipSettings": {
+        "WorksheetName": "Ttl_Inv",
+        "HeaderRow": 1,
+        "WritingRow": 1,
+        "ReadingAddress": "A:E"
+      }
+    }
+```
 #### NOS Combined
-
-
+```
+"NosCombinedSettings": {
+      "WipSettings": {
+        "FormulaRow": 1,
+        "ReferenceRow": 2,
+        "WorksheetName": "NOS_Colour_Combined",
+        "HeaderRow": 2,
+        "WritingRow": 3,
+        "ReadingAddress": "A:CE"
+      },
+      "FinalSettings": {
+        "WorksheetName": "NOS_Colour_Combined",
+        "WritingAddress": "A2"
+      },
+      "DataSourceSettings": {
+        "HeaderRow": 2,
+        "WritingRow": 3,
+        "WorksheetName": "NOS_Colour_Combined"
+      }
+    }
+```
 ### For Common Components refer to:
 
  * [Common Settings for all Banners](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/User-Settings-%23Common-Structure)
