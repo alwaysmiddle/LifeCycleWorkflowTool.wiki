@@ -35,9 +35,9 @@ If the folder directory is a network location, the user will be required to be c
 
 When changing this address **manually**, please make sure the path address is formatted with **double back slash**. 
 
+```
 Example: 
 
-```
 "WipOutputDirectory": "C:\\Users\\Middle\\Desktop",
 "FinalOutputDirectory": "C:\\Users\\Middle\\Desktop",
 ```
@@ -83,7 +83,14 @@ This is the password that protects edit privileges on the "Final" output file, "
 ```
 ### TheBay Worksheet Settings:
 #### Summary Chart
+* "ReportSettings" correspond to the summary worksheet in WIP template. 
+* "DateAddress" is the cell where date value updates to the user's choice at the start of script execution.
+* "ReadingAddress" is the area located on Summary Chart (WIP) being copied into Summary Chart (Final).
+* "WritingAddress" is the upper left corner of the area being copied to Summary Chart (Final).
+
 ```
+Example:
+
 "SummarySettings": {
       "ReportSettings": {
         "WorksheetName": "WF Summary Chart",
