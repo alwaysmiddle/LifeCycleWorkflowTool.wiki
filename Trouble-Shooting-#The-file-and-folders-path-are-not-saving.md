@@ -11,5 +11,5 @@ This will reset the all settings back to default on the next execution of the pr
 <!-- MARKDOWN LINKS & IMAGES -->
 <!-- https://www.markdownguide.org/basic-syntax/#reference-style-links -->
 
-[settings-folder-path]: https://i.imgur.com/8m0JaGM.png
+[settings-folder-path]: https://i.imgur.com/6JT2U2w.png
 [settings-files]: https://i.imgur.com/E5C2SQb.png
