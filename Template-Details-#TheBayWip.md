@@ -98,7 +98,7 @@ The values will not be converted to values only unless the [WipWbValuesOnly](htt
 <!-- MARKDOWN LINKS & IMAGES -->
 <!-- https://www.markdownguide.org/basic-syntax/#reference-style-links -->
 
-[WIP-template]: https://i.imgur.com/Je5BtlE.png
+[WIP-template]: https://i.imgur.com/n8zN9SZ.png
 [workflow-summary-chart]: https://i.imgur.com/eoEw4Ls.png
 [details-product]: https://i.imgur.com/6QbwvfX.png
 [inactive-upc]: https://i.imgur.com/cqaLRWR.png
