@@ -11,6 +11,7 @@ In general the operation for all lifecycle workflow can be generalized to taking
 
 There are few variations of input files depending on the banner, but generally the number of input files are 3 to 4.
 
+***
 The operations further divides into 3 types of operations ranking from simple operations to slightly more complex ones with added steps.
 The tasks that needs to be done on workflow template are categorized as follows:
 
@@ -23,7 +24,7 @@ The WIP operation is made up by a combination of the above operation types, usua
 For example, theBay banner has 4 input files, therefore has 4 operations, with a mix of operation types.
 Each operation type has its own version of user settings to guide its operations.
 
-
+***
 #### Workflow Steps
 
 This is general description of the steps taken by the automation program behind the scenes.
@@ -36,7 +37,7 @@ The temporary templates are opened awaiting for input files to be processed.
 5. The temporary files are saved.
 6. Output files are generated and transferred to output folders in accordance of user settings.
 
-
+***
 #### Settings Options
 
 Settings are divided into banner settings and worksheet settings. The following describe general functionalities each settings serve.
