@@ -2,8 +2,9 @@ When folder and file path are not saving between execution instances, it is most
 
 Simply go to This PC -> Documents -> LifeCycle Workflow Automation and delete the correct banner, the file extension should end in ".json".
 
-[![Settings folder path][settings-folder-path][settings-folder-path]
-[![Settings files][settings-files][settings-folder-path]
+[![Settings folder path][settings-folder-path]][settings-folder-path]
+
+[![Settings files][settings-files]][settings-files]
 
 This will reset the all settings back to default.
 
