@@ -6,7 +6,7 @@ Simply go to This PC -> Documents -> LifeCycle Workflow Automation and delete th
 
 [![Settings files][settings-files]][settings-files]
 
-This will reset the all settings back to default.
+This will reset the all settings back to default on the next execution of the program.
 
 <!-- MARKDOWN LINKS & IMAGES -->
 <!-- https://www.markdownguide.org/basic-syntax/#reference-style-links -->
