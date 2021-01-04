@@ -20,5 +20,5 @@ This is the main section to serve as starting point to advanced usage Workflow A
  * [Class Libraries](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/Class-Libraries)
 
 ##### List of solutions for common problems.
- * [Trouble Shooting](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/Trouble-Shooting)
+ * [Troubleshooting](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/Trouble-Shooting)
 ***
