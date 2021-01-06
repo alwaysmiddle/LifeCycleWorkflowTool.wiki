@@ -7,7 +7,6 @@
 * [Process Management](#process-management)
 * [Settings](#settings)
 * [Utilities](#utilities)
-* [Class in Alphabetical order](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/Class-Object-Compendium)
 ***
 <!-- ABOUT THE PROJECT -->
 ## Banner Operations
@@ -34,6 +33,3 @@ Classes that construct user settings and program settings
 
 ### Utilities
 Utilities classes 
-
-### Class Compendium
-[Dedicated page](https://github.com/alwaysmiddle/LifeCycleWorkflowTool/wiki/Class-Object-Compendium) of objects used and their short description
