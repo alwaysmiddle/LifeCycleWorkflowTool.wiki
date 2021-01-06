@@ -24,7 +24,7 @@ C:\Users\Username\AppData\Local\LifeCyccleWorkflow2
 
 Then delete the entire folder, this should uninstall all relevant files. 
 
-If you wish to delte the user settings as well, please navigate to:
+If you wish to delete the user settings as well, please navigate to:
 ```
 C:\Users\Username\Documents\LifeCycle Workflow Automation
 ```
