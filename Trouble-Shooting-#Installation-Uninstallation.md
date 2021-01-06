@@ -15,7 +15,9 @@ Run "setup.exe" and wait for icon on desktop to appear.
 Navtigate to "Control Panel" using the search function in windows, click "Add or Remove programs".
 Find "Lifecycle Workflow Tool" and click on uninstall. 
 
-If the **uninstalltion fails**, navigate to:
+##### If the **uninstalltion fails**
+
+Navigate to:
 ```
 C:\Users\Username\AppData\Local\LifeCyccleWorkflow2
 ```
